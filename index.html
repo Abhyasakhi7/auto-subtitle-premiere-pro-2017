@@ -1,0 +1,64 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Auto Subtitle Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="mark">AS</div>
+      <div>
+        <h1>Auto Subtitle</h1>
+        <p>Whisper transcription for Premiere Pro 2017</p>
+      </div>
+    </header>
+
+    <section class="panel">
+      <div class="section-title">
+        <label>Klip timeline terpilih</label>
+        <button id="refreshSelection" class="secondary">Refresh</button>
+      </div>
+      <div id="selectedClip" class="clip-name">Membaca pilihan di timeline...</div>
+      <p class="hint">Pilih tepat satu klip audio atau video di timeline Premiere, lalu tekan Refresh jika nama klip belum berubah.</p>
+    </section>
+
+    <section class="panel grid">
+      <div>
+        <label for="language">Bahasa audio</label>
+        <select id="language">
+          <option value="Indonesian" selected>Indonesia</option>
+          <option value="English">English</option>
+          <option value="auto">Deteksi otomatis</option>
+        </select>
+      </div>
+      <div>
+        <label for="model">Model Whisper</label>
+        <select id="model">
+          <option value="tiny">Tiny - paling cepat</option>
+          <option value="base">Base</option>
+          <option value="small">Small</option>
+          <option value="medium">Medium</option>
+          <option value="large" selected>Large - paling akurat</option>
+        </select>
+      </div>
+    </section>
+
+    <button id="generate">CREATE SUBTITLE</button>
+    <div id="status" class="status">Pilih satu klip di timeline untuk memulai.</div>
+
+    <section class="panel">
+      <h2>Setelah selesai</h2>
+      <ol>
+        <li>SRT dibuat di folder media sumber.</li>
+        <li>Timestamp disesuaikan dengan posisi klip di sequence.</li>
+        <li>Import SRT ke Project panel, lalu tarik ke sequence.</li>
+      </ol>
+      <p class="hint">Tahap ini menghasilkan SRT dari klip terpilih. Penempatan caption otomatis ke track masih perlu integrasi terpisah.</p>
+    </section>
+    <footer>Auto Subtitle Generator · Timeline Clip Edition</footer>
+  </main>
+  <script src="js/main.js"></script>
+</body>
+</html>

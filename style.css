@@ -1,0 +1,48 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: #202124; color: #f1f1f1;
+  font: 13px "Segoe UI", Arial, sans-serif;
+}
+.app { padding: 16px; }
+header { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+.mark {
+  width: 42px; height: 42px; border-radius: 10px; background: #5b7cfa;
+  display: grid; place-items: center; font-weight: 800; font-size: 15px;
+}
+h1 { font-size: 17px; margin: 0 0 3px; }
+header p, .hint, footer { color: #aeb3bb; }
+header p { margin: 0; font-size: 11px; }
+.panel {
+  background: #2b2d31; border: 1px solid #3c4047; border-radius: 8px;
+  padding: 12px; margin-bottom: 12px;
+}
+label { display: block; font-weight: 600; margin-bottom: 8px; }
+input, select {
+  width: 100%; padding: 9px; color: #f1f1f1; background: #191a1d;
+  border: 1px solid #555b65; border-radius: 5px;
+}
+.grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+.section-title { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.section-title label { margin-bottom: 0; }
+.clip-name {
+  padding: 10px; border: 1px solid #555b65; border-radius: 5px;
+  background: #191a1d; min-height: 38px; overflow-wrap: anywhere;
+}
+button {
+  width: 100%; padding: 12px; margin: 2px 0 12px; border: 0;
+  border-radius: 6px; background: #5b7cfa; color: white;
+  font-weight: 700; cursor: pointer;
+}
+button.secondary { width: auto; padding: 7px 11px; margin: 0; background: #454a55; }
+button:disabled { opacity: .5; cursor: wait; }
+.status {
+  background: #191a1d; border: 1px solid #3c4047; border-radius: 6px;
+  padding: 10px; margin-bottom: 12px; line-height: 1.5;
+  overflow-wrap: anywhere; white-space: pre-wrap;
+}
+.status.error { color: #ff9292; }
+.status.success { color: #8fe0a2; }
+h2 { font-size: 13px; margin: 0 0 8px; }
+ol { padding-left: 19px; margin: 0; line-height: 1.7; }
+.hint { font-size: 11px; line-height: 1.45; margin: 8px 0 0; }
+footer { text-align: center; font-size: 10px; padding: 5px; }
